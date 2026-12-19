@@ -1,0 +1,6 @@
+cryptography
+pandas
+dilithium-py
+reportlab
+jupyter
+ipykernel

@@ -1,0 +1,12 @@
+private_key.pem
+aes.key
+*.enc
+*.pkg
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*private*.asc
+*secret*.asc
+*secret*.gpg
+attack_tmp/
