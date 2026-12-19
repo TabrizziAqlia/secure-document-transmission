@@ -82,6 +82,8 @@ Urutan yang dipilih: **Encrypt-then-Sign**. Dokumen dienkripsi dengan AES-GCM, l
 ## Pengiriman laporan ke dosen
 Laporan PDF dienkripsi dengan public key dosen dan ditandatangani dengan private key OpenPGP kelompok. Fingerprint kunci OpenPGP kelompok: `1D4B 5B3E 5C29 7170 BA5F 91FC A653 51AE D13A DE32`.
 
+Kunci publik dosen: `kunci_publik_dosen_KID.asc`. Fingerprint kunci OpenPGP dosen (sabrina <sabrinaamelialevi@unesa.ac.id>), sudah dicocokkan dengan file dari dosen: `9427 8645 31E9 6A90 354F 8C54 1DBE 118E AB88 6731`.
+
 ## Catatan keamanan
 - `private_key.pem`, `aes.key`, dan private key OpenPGP tidak diunggah (lihat `.gitignore`).
 - Private key Ed25519 disimpan terenkripsi dengan password.
